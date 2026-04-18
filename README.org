@@ -4,6 +4,6 @@ A Common Lisp based implementation of DASL (Data-Addressed Structures & Links), 
 
 |---------+------------------------------------------------------------|
 | source  | git:https://gitlab.chise.org/CHISE/cl-dasl.git            |
-| commit  | 0000000                                                    |
+| commit  | aac8028                                                    |
 | systems | cl-dasl                                                   |
 |---------+------------------------------------------------------------|
