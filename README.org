@@ -7,4 +7,4 @@ A Common Lisp based implementation of DASL (Data-Addressed Structures & Links), 
 | commit  | aac8028                                                    |
 | systems | cl-dasl                                                   |
 |---------+------------------------------------------------------------|
- 
+  
